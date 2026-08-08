@@ -3,7 +3,9 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 
-const resumeUrl = "/syahid-hidayatullah-resume.pdf";
+const githubPagesBasePath = "/syahid-qa-portfolio";
+const resumeUrl = `${githubPagesBasePath}/syahid-hidayatullah-resume.pdf`;
+const profileImageUrl = `${githubPagesBasePath}/syahid-profile.jpeg`;
 const githubProfileUrl = "https://github.com/Syahid-Oz";
 
 type GithubProject = {
@@ -121,6 +123,6 @@ export default function Home() {
 }
 
 function SectionLabel({ index, title }: { index: string; title: string }) { return <div className="section-label"><span>{index}</span><h2>{title}</h2><i /></div>; }
-function ProfileCard() { return <div className="profile-card reveal"><div className="card-top"><span>PROFILE / 001</span><span className="card-signal">● LIVE</span></div><div className="avatar"><Image src="/syahid-profile.jpeg" alt="Portrait of Syahid Hidayatullah Bin Rayalli" fill sizes="84px" priority /></div><h2>Syahid Hidayatullah<br />Bin Rayalli</h2><p className="profile-role">QA MANUAL TESTER</p><div className="profile-fields"><p><span>STATUS</span><b><i className="status-dot" /> Open to Work</b></p><p><span>LOCATION</span><b>Malaysia</b></p><p><span>EXPERIENCE</span><b>2+ Years</b></p><p><span>CERTIFICATION</span><b>ISTQB CTFL</b></p></div><div className="card-foot"><span>QUALITY // SYSTEMS</span><span>↗</span></div></div>; }
+function ProfileCard() { return <div className="profile-card reveal"><div className="card-top"><span>PROFILE / 001</span><span className="card-signal">● LIVE</span></div><div className="avatar"><Image src={profileImageUrl} alt="Portrait of Syahid Hidayatullah Bin Rayalli" fill sizes="84px" priority /></div><h2>Syahid Hidayatullah<br />Bin Rayalli</h2><p className="profile-role">QA MANUAL TESTER</p><div className="profile-fields"><p><span>STATUS</span><b><i className="status-dot" /> Open to Work</b></p><p><span>LOCATION</span><b>Malaysia</b></p><p><span>EXPERIENCE</span><b>2+ Years</b></p><p><span>CERTIFICATION</span><b>ISTQB CTFL</b></p></div><div className="card-foot"><span>QUALITY // SYSTEMS</span><span>↗</span></div></div>; }
 function DemoStep({ label, text }: { label: string; text: string }) { return <div className="demo-step"><span>{label}</span><b>{text}</b></div>; }
 function Credential({ title, detail }: { title: string; detail: string }) { return <div className="credential"><span>✓</span><div><h3>{title}</h3><p>{detail}</p></div></div>; }
