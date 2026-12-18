@@ -3,9 +3,8 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 
-const githubPagesBasePath = "/syahid-qa-portfolio";
-const resumeUrl = `${githubPagesBasePath}/syahid-hidayatullah-resume.pdf`;
-const profileImageUrl = `${githubPagesBasePath}/syahid-profile.jpeg`;
+const resumeUrl = "/syahid-hidayatullah-resume.pdf";
+const profileImageUrl = "/syahid-profile.jpeg";
 const githubProfileUrl = "https://github.com/Syahid-Oz";
 
 type GithubProject = {

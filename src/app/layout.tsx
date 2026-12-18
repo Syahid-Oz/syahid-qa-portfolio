@@ -12,13 +12,20 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = "https://manyproject.my";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Syahid Hidayatullah | QA Manual Tester & Software Tester",
   description: "Portfolio of Syahid Hidayatullah, QA Manual Tester and IT Specialist specializing in manual software testing, test case design, regression testing, defect tracking, Selenium and technical support.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Syahid Hidayatullah | QA Manual Tester & Software Tester",
     description: "QA Manual Tester and IT Specialist portfolio.",
     type: "website",
+    url: siteUrl,
   },
 };
 
