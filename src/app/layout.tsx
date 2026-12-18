@@ -1,29 +1,36 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Newsreader, Courier_Prime } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const courierPrime = Courier_Prime({
+  variable: "--font-courier",
   subsets: ["latin"],
+  weight: ["400", "700"],
+  display: "swap",
 });
 
 const siteUrl = "https://manyproject.my";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Syahid Hidayatullah | QA Manual Tester & Software Tester",
-  description: "Portfolio of Syahid Hidayatullah, QA Manual Tester and IT Specialist specializing in manual software testing, test case design, regression testing, defect tracking, Selenium and technical support.",
+  title: "Syahid Hidayatullah | Software Engineer & QA Tester",
+  description:
+    "Portfolio of Syahid Hidayatullah, software engineer, QA manual tester and IT specialist. Manual software testing, test case design, regression testing, defect tracking, C# / .NET, Python, Selenium and technical support.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Syahid Hidayatullah | QA Manual Tester & Software Tester",
-    description: "QA Manual Tester and IT Specialist portfolio.",
+    title: "Syahid Hidayatullah | Software Engineer & QA Tester",
+    description:
+      "Software engineering, quality assurance and technical problem-solving portfolio.",
     type: "website",
     url: siteUrl,
   },
@@ -33,9 +40,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${newsreader.variable} ${courierPrime.variable}`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body>{children}</body>
     </html>
   );
 }
