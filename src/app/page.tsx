@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 
-const RESUME_URL = "/syahid-hidayatullah-resume.pdf";
+const RESUME_URL = "/syahid-qa-portfolio/syahid-hidayatullah-resume.pdf";
 const GITHUB_PROFILE_URL = "https://github.com/Syahid-Oz";
 const LINKEDIN_URL =
   "https://www.linkedin.com/in/syahid-hidayatullah-rayalli-b65879194/";

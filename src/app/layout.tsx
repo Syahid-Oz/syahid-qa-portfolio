@@ -17,7 +17,8 @@ const courierPrime = Courier_Prime({
   display: "swap",
 });
 
-const siteUrl = "https://manyproject.my";
+const siteUrl = "https://syahid-oz.github.io";
+const sitePath = "/syahid-qa-portfolio/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -25,14 +26,14 @@ export const metadata: Metadata = {
   description:
     "Portfolio of Syahid Hidayatullah, software engineer, QA manual tester and IT specialist. Manual software testing, test case design, regression testing, defect tracking, C# / .NET, Python, Selenium and technical support.",
   alternates: {
-    canonical: "/",
+    canonical: sitePath,
   },
   openGraph: {
     title: "Syahid Hidayatullah | Software Engineer & QA Tester",
     description:
       "Software engineering, quality assurance and technical problem-solving portfolio.",
     type: "website",
-    url: siteUrl,
+    url: `${siteUrl}${sitePath}`,
   },
 };
 

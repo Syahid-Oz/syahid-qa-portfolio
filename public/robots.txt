@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manyproject.my/sitemap.xml
+Sitemap: https://syahid-oz.github.io/syahid-qa-portfolio/sitemap.xml
